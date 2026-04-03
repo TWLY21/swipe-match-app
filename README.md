@@ -1,6 +1,6 @@
-# Swipe Match App Native (No Expo Go)
+# Swipe Match App Native (without Expo Go)
 
-Pure React Native CLI version of the swipe-based matching MVP.
+Pure React Native CLI version of the swipe-based matching.
 
 ## Location
 `C:\Users\User\Projects\swipe-match-app-native`
